@@ -1,0 +1,40 @@
+.formContainer {
+  background-color: var(--color-bg);
+  padding: 40px;
+  border-radius: var(--radius-card);
+  max-width: 400px;
+  margin: auto;
+  border: 1px solid #333;
+}
+
+.inputField {
+  background: var(--color-surface);
+  border: 1px solid #333;
+  color: white;
+  padding: 15px 25px;
+  border-radius: var(--radius-pill);
+  width: 100%;
+  margin-bottom: 15px;
+  outline: none;
+}
+
+.inputField:focus {
+  border-color: var(--color-primary);
+}
+
+.mainButton {
+  background: var(--color-primary);
+  color: black;
+  font-weight: 800;
+  padding: 15px;
+  border-radius: var(--radius-pill);
+  width: 100%;
+  border: none;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+.googleBtn {
+  margin-top: 20px;
+  border-radius: var(--radius-pill) !important;
+}

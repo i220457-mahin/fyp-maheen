@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Pitch Perfect Upwork Sender",
+  "version": "1.0",
+  "description": "Bridges your Pitch Perfect local dashboard to Upwork for instant AI proposal injection.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://localhost/*",
+    "https://*.upwork.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://localhost:5173/*", "http://localhost:3000/*", "http://localhost:5000/*"],
+      "js": ["content_localhost.js"]
+    },
+    {
+      "matches": ["https://*.upwork.com/*"],
+      "js": ["content_upwork.js"]
+    }
+  ]
+}

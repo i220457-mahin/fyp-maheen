@@ -1,0 +1,150 @@
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  padding: 20px;
+  animation: fadeIn 0.6s ease-out;
+  background-color: #000; /* Pure Black Background */
+  min-height: 100vh;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Modern Dark Welcome Banner */
+.welcomeBanner {
+  background: linear-gradient(135deg, #1a1a1a 0%, #000 100%);
+  border: 1px solid #333;
+  border-radius: 24px;
+  padding: 3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.welcomeBanner::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -10%;
+  width: 300px;
+  height: 300px;
+  background: var(--color-primary);
+  filter: blur(120px);
+  opacity: 0.1;
+}
+
+.bannerTitle {
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: #fff;
+}
+
+.bannerTitle span {
+  color: var(--color-primary);
+}
+
+.bannerText {
+  color: #888;
+  font-size: 1.1rem;
+  margin-top: 0.5rem;
+}
+
+.bannerImage {
+  height: 140px;
+  filter: drop-shadow(0 10px 20px rgba(0,0,0,0.5));
+}
+
+/* Stats Section */
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.statCard {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  transition: 0.3s;
+}
+
+.statCard:hover {
+  border-color: var(--color-primary);
+  background: rgba(249, 212, 35, 0.05);
+  transform: translateY(-5px);
+}
+
+.statIconWrapper {
+  background: var(--color-primary);
+  color: #000;
+  width: 55px;
+  height: 55px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.statValue {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #fff;
+}
+
+.statLabel {
+  color: #777;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Table Section */
+.tableCard {
+    background: #0f0f0f !important;
+    border: 1px solid #222 !important;
+    border-radius: 24px !important;
+}
+
+.tableTitle {
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin-bottom: 2rem;
+}
+
+.table th {
+  background: #151515;
+  color: var(--color-primary);
+  padding: 1.2rem;
+  border-bottom: 1px solid #222;
+}
+
+.table td {
+  padding: 1.2rem;
+  color: #ccc;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.table tbody tr:hover {
+  background: rgba(249, 212, 35, 0.02);
+}
+
+.statusBadge {
+  padding: 6px 16px;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 0.75rem;
+}
+
+.activeBadge { background: rgba(16, 185, 129, 0.1); color: #10b981; border: 1px solid rgba(16, 185, 129, 0.2); }

@@ -1,0 +1,98 @@
+/* Container Switch at top */
+.headerToggle {
+  background: #1e1e1e;
+  padding: 5px;
+  border-radius: 50px;
+  display: flex;
+  margin-bottom: 30px;
+  border: 1px solid #333;
+}
+
+.activeTab {
+  flex: 1;
+  background: var(--color-primary); /* Yellow */
+  color: #000;
+  border: none;
+  padding: 12px;
+  border-radius: 50px;
+  font-weight: 800;
+}
+
+.inactiveTab {
+  flex: 1;
+  background: transparent;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 900;
+  margin-bottom: 25px;
+  color: #fff;
+}
+
+/* FIX: Stacks items vertically so they don't jumble */
+.formStack {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: left;
+}
+
+.inputGroup label {
+  font-size: 13px;
+  color: #888;
+  font-weight: 600;
+  padding-left: 15px;
+}
+
+.inputGroup input {
+  background: #fff; /* White background for the input box */
+  border: 1px solid #ddd;
+  color: #000;
+  padding: 16px 25px;
+  border-radius: 50px;
+  outline: none;
+  font-size: 15px;
+  width: 100%;
+  box-sizing: border-box; /* Important for width */
+}
+
+.mainBtnPill {
+  background: var(--color-primary);
+  color: #000;
+  padding: 18px;
+  border-radius: 50px;
+  width: 100%;
+  border: none;
+  font-weight: 900;
+  font-size: 16px;
+  cursor: pointer;
+  letter-spacing: 1px;
+}
+
+.divider {
+  text-align: center;
+  border-bottom: 1px solid #222;
+  line-height: 0.1em;
+  margin: 30px 0;
+  color: #555;
+}
+.divider span { background: #141414; padding: 0 15px; }
+
+.googleContainer { display: flex; justify-content: center; margin-bottom: 20px; }
+
+.footerText { text-align: center; color: #777; font-size: 14px; margin-top: 15px; }
+.yellowLink { color: var(--color-primary); font-weight: 800; cursor: pointer; }
+
+.errorText { color: #ff4d4d; text-align: center; margin-bottom: 10px; }

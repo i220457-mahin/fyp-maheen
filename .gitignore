@@ -1,0 +1,19 @@
+# Node.js
+node_modules/
+backend/.env
+frontend/.env
+dist/
+
+# Python
+__pycache__/
+ai_service/venv/
+*.pyc
+ai_service/.env
+
+# Large Models (Do not upload 8GB files to GitHub!)
+*.safetensors
+*.bin
+*.pt
+ai_service/my_best_b2b_model/
+ai_service/final_proposal_model/
+

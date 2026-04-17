@@ -1,0 +1,56 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --font-serif: 'Lora', serif;
+  --font-sans: 'Poppins', sans-serif;
+  
+  --color-primary: #3B82F6; 
+  --color-primary-dark: #2563EB;
+  --color-bg-light: #F0F7FF; 
+  --color-surface: #FFFFFF;
+  --color-text-primary: #1E293B; 
+  --color-text-secondary: #64748B;
+  --color-border: #E2E8F0;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--color-bg-light);
+  color: var(--color-text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+a:hover {
+  color: var(--color-primary-dark);
+} */
+ :root {
+  --color-primary: #F9D423;    /* Professional Yellow */
+  --color-bg: #000000;         /* Pure Black */
+  --color-card: #141414;       /* Deep Grey for Card */
+  --color-input: #1E1E1E;      /* Input Background */
+  --color-text: #FFFFFF;
+  --color-text-dim: #999999;
+  --radius-pill: 50px;
+  --radius-card: 30px;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
+input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 30px #eef2f7 inset !important;
+}

@@ -1,0 +1,10 @@
+cd backend
+npm start
+
+
+cd frontend
+npm run dev
+
+cd ai_service
+pip install -r requirements.txt
+python main.py

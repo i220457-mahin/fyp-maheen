@@ -1,0 +1,40 @@
+# # # ai_service/requirements.txt (Ensure this line exists)
+# # fastapi
+# # uvicorn
+# # torch
+# # transformers
+# # accelerate
+# # safetensors
+# # sentencepiece  <-- ADD THIS LINE
+# # protobuf
+# # nltk
+
+# fastapi
+# uvicorn
+# torch
+# transformers
+# peft
+# accelerate
+# sentencepiece
+# protobuf
+# pydantic
+
+# Web Server and API
+fastapi
+uvicorn
+pydantic
+python-multipart
+requests
+
+# AI and Machine Learning (Analyst local model)
+torch
+transformers
+accelerate
+peft
+sentencepiece
+protobuf
+nltk
+# Visual PDF Extraction (Handles columns and layout)
+pdfplumber
+sentence-transformers
+PyMuPDF
